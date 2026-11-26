@@ -3,3 +3,11 @@ __pycache__/
 .pytest_cache/
 .venv/
 test.env
+.tmp/debug/data/oauth.sqlite3
+src/imap_smtp_mcp.egg-info/dependency_links.txt
+src/imap_smtp_mcp.egg-info/PKG-INFO
+.gitignore
+src/imap_smtp_mcp.egg-info/requires.txt
+.gitignore
+src/imap_smtp_mcp.egg-info/SOURCES.txt
+src/imap_smtp_mcp.egg-info/top_level.txt
